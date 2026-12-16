@@ -29,6 +29,8 @@ Production-конфигурация сайта на коммите `eaa458b` с�
 
 В списке специальных параметров уровня события в GA4 видны `button_name`, `page_section`, `filter_value`, `delivery_zone`, `wrap_type`, `lead_zone` и `messenger`. События `generate_lead`, `contact_click` и `messenger_click` впервые отмечены ключевыми без значения по умолчанию. Отсчёт ключевых событий начинается с включения этой настройки.
 
-При первоначальной проверке Realtime показал одного пользователя, `page_view` на главной и в каталоге, `cta_click`, `first_visit` и `session_start`. Во время исходной проверки заявки по ссылке U-01 на коммите `c4d20f8` в Realtime видны по одному событию `generate_lead` и `form_error`, а также `form_start`, `cta_click`, `page_view` и `scroll`. Данные новой заявки из `leads!A3` в GA4 и параметры событий в DebugView пока не проверены.
+При первоначальной проверке Realtime показал одного пользователя, `page_view` на главной и в каталоге, `cta_click`, `first_visit` и `session_start`. Во время исходной проверки заявки по ссылке U-01 на коммите `c4d20f8` в Realtime видны по одному событию `generate_lead` и `form_error`, а также `form_start`, `cta_click`, `page_view` и `scroll`. Событие заявки из `leads!A3` в GA4 не проверено.
+
+16 декабря Tag Assistant подключён к веб-потоку `G-CNLJ1MD36N`. В DebugView видны `page_view`, `cta_click`, `catalog_filter`, `bouquet_build`, `form_start`, `form_error` и одно `generate_lead` после отправки учебной заявки CUSTOM из `leads!A4`. У `bouquet_build` проверены `stems_count = 11`, `total_price = 2340` и `wrap_type = kraft`. Параметры остальных событий в этом прогоне не проверялись.
 
 Локальные вызовы проверяются подпиской `document.addEventListener('lepestok:analytics', ({ detail }) => console.log(detail))`.
