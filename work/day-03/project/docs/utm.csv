@@ -1,0 +1,13 @@
+номер,канал,размещение,utm_source,utm_medium,utm_campaign,utm_content,utm_term,страница,размеченный путь,полная ссылка,короткая ссылка,адрес публикации,дата публикации,примечание
+U-01,Instagram,Ссылка в био,instagram,social,mothers_day_nov_2026,bio,not_set,index.html,/index.html?utm_source=instagram&utm_medium=social&utm_campaign=mothers_day_nov_2026&utm_content=bio&utm_term=not_set,,,,,
+U-02,Instagram,Автоответ «УХОД»,instagram,social,mothers_day_nov_2026,reel_care_01,not_set,care.html,/care.html?utm_source=instagram&utm_medium=social&utm_campaign=mothers_day_nov_2026&utm_content=reel_care_01&utm_term=not_set,,,,,
+U-03,Instagram,Автоответ «ОФИС»,instagram,social,office_flowers_2026,reel_care_01_office,not_set,delivery.html#office,/delivery.html?utm_source=instagram&utm_medium=social&utm_campaign=office_flowers_2026&utm_content=reel_care_01_office&utm_term=not_set#office,,,,,
+U-04,Instagram,Ссылка в Stories,instagram,social,mothers_day_nov_2026,stories_01,not_set,catalog.html,/catalog.html?utm_source=instagram&utm_medium=social&utm_campaign=mothers_day_nov_2026&utm_content=stories_01&utm_term=not_set,,,,,
+U-05,ВКонтакте,Пост в сообществе,vk,social,mothers_day_nov_2026,post_01,not_set,catalog.html,/catalog.html?utm_source=vk&utm_medium=social&utm_campaign=mothers_day_nov_2026&utm_content=post_01&utm_term=not_set,,,,,
+U-06,ВКонтакте,Товар в разделе «Товары»,vk,social,mothers_day_nov_2026,market_b01,not_set,catalog.html,/catalog.html?utm_source=vk&utm_medium=social&utm_campaign=mothers_day_nov_2026&utm_content=market_b01&utm_term=not_set,,,,,
+U-07,Telegram,Пост в канале,telegram,social,mothers_day_nov_2026,post_01,not_set,builder.html,/builder.html?utm_source=telegram&utm_medium=social&utm_campaign=mothers_day_nov_2026&utm_content=post_01&utm_term=not_set,,,,,
+U-08,Telegram,Закреплённое сообщение,telegram,social,mothers_day_nov_2026,pinned_01,not_set,index.html,/index.html?utm_source=telegram&utm_medium=social&utm_campaign=mothers_day_nov_2026&utm_content=pinned_01&utm_term=not_set,,,,,
+U-09,YouTube,Описание Shorts,youtube,social,mothers_day_nov_2026,shorts_build,not_set,builder.html,/builder.html?utm_source=youtube&utm_medium=social&utm_campaign=mothers_day_nov_2026&utm_content=shorts_build&utm_term=not_set,,,,,Из ролика о сборке — сразу к конструктору
+U-10,Блогер 1,Размещение у партнёра,,affiliate,mothers_day_nov_2026,,not_set,catalog.html,,,,,,Ожидаются ник и формат публикации
+U-11,Блогер 2,Размещение у партнёра,,affiliate,mothers_day_nov_2026,,not_set,builder.html,,,,,,Ожидаются ник и формат публикации
+U-12,Открытки,QR-код в букете,card_qr,qr,repeat_order_2026,bouquet_card,not_set,catalog.html,/catalog.html?utm_source=card_qr&utm_medium=qr&utm_campaign=repeat_order_2026&utm_content=bouquet_card&utm_term=not_set,,,,,
