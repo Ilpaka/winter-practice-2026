@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FBF6F1">
+  <title>Оформление заказа · Лепесток 24</title>
+  <meta name="description" content="Форма заявки, контакты мастерской и адрес самовывоза.">
+  <meta property="og:title" content="Оформление заказа · Лепесток 24">
+  <meta property="og:description" content="Форма заявки, контакты мастерской и адрес самовывоза.">
+  <meta property="og:image" content="img/preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <link rel="icon" href="img/icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/site.css">
+  <script defer src="js/config.js"></script>
+  <script defer src="js/analytics.js"></script>
+  <script defer src="js/site.js"></script>
+  <script defer src="js/form.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Перейти к содержанию</a>
+  <header class="site-head"><div class="container header-inner">
+    <a class="wordmark" href="index.html"><img src="img/icon.svg" width="32" height="32" alt=""><span translate="no">Лепесток 24<small>ЦВЕТОЧНАЯ МАСТЕРСКАЯ</small></span></a>
+    <nav class="nav" aria-label="Основное меню"><a href="index.html">Главная</a><a href="catalog.html">Каталог</a><a href="builder.html">Конструктор</a><a href="delivery.html">Доставка</a><a href="care.html">Уход</a><a href="contacts.html" aria-current="page" >Заказ</a></nav>
+    <a class="header-phone" href="tel:+79008242424" data-event="contact_click" data-contact-type="phone">+7 (900) 824-24-24</a>
+  </div></header>
+  <main class="container" id="content">
+    <section><p class="kicker">Заявка на букет</p><h1>Оформление заказа</h1>
+      <div class="two">
+        <form id="order-form" class="panel" method="post" novalidate>
+          <noscript><p>Для отправки заявки включите JavaScript.</p></noscript>
+          <p class="hint">Поля с пометкой «необязательно» можно оставить пустыми.</p>
+          <fieldset class="fields"><legend>Ваши контакты</legend>
+          <div><label for="name">Имя</label><input id="name" name="name" aria-describedby="name-error" autocomplete="section-customer name" minlength="2" maxlength="60" required><div class="error" id="name-error"></div></div>
+          <div><label for="phone">Телефон в формате +7XXXXXXXXXX</label><input id="phone" name="phone" aria-describedby="phone-error" type="tel" inputmode="tel" autocomplete="section-customer tel" maxlength="24" required><div class="error" id="phone-error"></div></div>
+          <div><label for="email">E-mail (необязательно)</label><input id="email" name="email" aria-describedby="email-error" type="email" autocomplete="email" maxlength="200" spellcheck="false"><div class="error" id="email-error"></div></div>
+          </fieldset>
+          <fieldset class="fields"><legend>Букет и доставка</legend>
+            <div><label for="item_id">Артикул</label><select name="item_id" id="item_id" required aria-describedby="item_id-error"><option value="">Выберите букет</option><option value="B-01">B-01 · Маме</option><option value="B-02">B-02 · Маме</option><option value="B-03">B-03 · Маме</option><option value="B-04">B-04 · Маме</option><option value="B-05">B-05 · Маме</option><option value="B-06">B-06 · Маме</option><option value="B-07">B-07 · Моно</option><option value="B-08">B-08 · Моно</option><option value="B-09">B-09 · Моно</option><option value="B-10">B-10 · Моно</option><option value="B-11">B-11 · Моно</option><option value="B-12">B-12 · Моно</option><option value="B-13">B-13 · Авторские</option><option value="B-14">B-14 · Авторские</option><option value="B-15">B-15 · Авторские</option><option value="B-16">B-16 · Авторские</option><option value="B-17">B-17 · Авторские</option><option value="B-18">B-18 · Авторские</option><option value="B-19">B-19 · Корзины</option><option value="B-20">B-20 · Корзины</option><option value="B-21">B-21 · Корзины</option><option value="B-22">B-22 · Корзины</option><option value="B-23">B-23 · Корзины</option><option value="B-24">B-24 · Корзины</option></select><div class="error" id="item_id-error"></div></div>
+            <div><label for="delivery_date">Дата доставки</label><input id="delivery_date" name="delivery_date" aria-describedby="delivery_date-error" type="date" required><div class="error" id="delivery_date-error"></div></div>
+            <div><label for="delivery_zone">Зона доставки</label><select name="delivery_zone" id="delivery_zone" required aria-describedby="delivery_zone-error"><option value="">Выберите зону</option><option value="center">Центр</option><option value="north">Северный район</option><option value="south">Южный район</option><option value="suburb">Пригород</option><option value="pickup">Самовывоз</option></select><div class="error" id="delivery_zone-error"></div></div>
+            <p class="wide" id="custom-preview" hidden></p>
+          </fieldset>
+          <fieldset class="fields"><legend>Получатель</legend>
+            <div><label for="recipient_name">Имя (необязательно)</label><input id="recipient_name" name="recipient_name" aria-describedby="recipient_name-error" autocomplete="section-recipient name" minlength="2" maxlength="60"><div class="error" id="recipient_name-error"></div></div>
+            <div><label for="recipient_phone">Телефон +7XXXXXXXXXX (необязательно)</label><input id="recipient_phone" name="recipient_phone" aria-describedby="recipient_phone-error" type="tel" inputmode="tel" autocomplete="section-recipient tel" maxlength="24"><div class="error" id="recipient_phone-error"></div></div>
+          </fieldset>
+          <input type="hidden" name="request_id"><input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_content"><input type="hidden" name="utm_term"><input type="hidden" name="custom_composition">
+          <label class="check"><input name="consent" type="checkbox" required aria-describedby="consent-error">Согласен на обработку персональных данных</label>
+          <div class="error" id="consent-error"></div>
+          <p><a class="text-link" href="privacy.html">Политика конфиденциальности</a></p>
+          <button type="submit" id="order-submit" disabled data-event="cta_click" data-button-name="submit_order" data-page-section="order_form">Отправить заявку</button>
+          <p class="error" role="status" data-notice></p>
+        </form>
+        <aside>
+          <div class="panel tint"><h2>Мастерская</h2><a class="header-phone" href="tel:+79008242424" data-event="contact_click" data-contact-type="phone">+7 (900) 824-24-24</a><br><a class="text-link" href="mailto:order@lepestok24.example" data-event="contact_click" data-contact-type="email">order@lepestok24.example</a><p class="hint">Контакты приведены из учебного ТЗ.</p></div>
+          <div class="panel"><h3>Мессенджеры</h3><p>Адреса Telegram и WhatsApp мастерской пока не опубликованы.</p></div>
+          <div class="panel"><h3>Самовывоз</h3><address>г. Новоозёрск, ул. Цветочная, д. 24</address><p class="hint">Точка на карте требует подтверждения.</p></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="site-foot"><div class="container footer-inner">
+    <div><a class="wordmark" href="index.html"><img src="img/icon.svg" width="32" height="32" alt=""><span translate="no">Лепесток 24<small>ЦВЕТОЧНАЯ МАСТЕРСКАЯ</small></span></a><address>г. Новоозёрск, ул. Цветочная, д. 24</address></div>
+    <div><div class="footer-links"><a href="privacy.html">Конфиденциальность</a><a class="text-link" href="mailto:order@lepestok24.example" data-event="contact_click" data-contact-type="email">order@lepestok24.example</a></div><p class="small">Ссылки на соцсети мастерской появятся после публикации.</p></div>
+  </div></footer>
+</body>
+</html>

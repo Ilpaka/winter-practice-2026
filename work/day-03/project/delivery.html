@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FBF6F1">
+  <title>Доставка и оплата · Лепесток 24</title>
+  <meta name="description" content="Зоны, тарифы и интервалы доставки цветов в Новоозёрске.">
+  <meta property="og:title" content="Доставка и оплата · Лепесток 24">
+  <meta property="og:description" content="Зоны, тарифы и интервалы доставки цветов в Новоозёрске.">
+  <meta property="og:image" content="img/preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <link rel="icon" href="img/icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/site.css">
+  <script defer src="js/config.js"></script>
+  <script defer src="js/analytics.js"></script>
+  <script defer src="js/site.js"></script>
+  
+</head>
+<body>
+  <a class="skip" href="#content">Перейти к содержанию</a>
+  <header class="site-head"><div class="container header-inner">
+    <a class="wordmark" href="index.html"><img src="img/icon.svg" width="32" height="32" alt=""><span translate="no">Лепесток 24<small>ЦВЕТОЧНАЯ МАСТЕРСКАЯ</small></span></a>
+    <nav class="nav" aria-label="Основное меню"><a href="index.html">Главная</a><a href="catalog.html">Каталог</a><a href="builder.html">Конструктор</a><a href="delivery.html" aria-current="page" >Доставка</a><a href="care.html">Уход</a><a href="contacts.html">Заказ</a></nav>
+    <a class="header-phone" href="tel:+79008242424" data-event="contact_click" data-contact-type="phone">+7 (900) 824-24-24</a>
+  </div></header>
+  <main class="container" id="content">
+    <section>
+      <p class="kicker">Новоозёрск и пригород</p><h1>Доставка и оплата</h1>
+      <div class="two">
+        <form id="delivery" class="panel">
+          <h2>Калькулятор доставки</h2>
+          <div class="fields">
+            <label>Зона<select name="delivery_zone"><option value="center">Центр</option><option value="north">Северный район</option><option value="south">Южный район</option><option value="suburb">Пригород</option><option value="pickup">Самовывоз</option></select></label>
+            <label>Стоимость заказа, ₽<input type="number" name="amount" min="0" step="1" value="2900" inputmode="numeric" required></label>
+          </div>
+          <div class="actions"><button type="submit">Рассчитать</button><output id="delivery-price" aria-live="polite"></output></div>
+        </form>
+        <div class="panel tint"><h3>Тарифы</h3><dl class="tariffs"><dt>Центр</dt><dd>300 ₽</dd><dt>Северный район</dt><dd>450 ₽</dd><dt>Южный район</dt><dd>450 ₽</dd><dt>Пригород</dt><dd>700 ₽</dd><dt>Самовывоз</dt><dd>Бесплатно</dd></dl><p>При заказе от 6 000 ₽ доставка бесплатная.</p></div>
+      </div>
+    </section>
+    <section><h2>Интервалы и условия</h2><p>С 09:00 до 21:00, каждые два часа: 09:00–11:00, 11:00–13:00, 13:00–15:00, 15:00–17:00, 17:00–19:00 и 19:00–21:00.</p><p>Интервал и способ оплаты уточнит менеджер при подтверждении заказа.</p></section>
+    <section class="panel tint" id="office"><h2>Букеты в офис по подписке</h2><p>Свежие цветы в офис каждую неделю. Состав, условия и стоимость уточняются.</p><a class="button" href="contacts.html" data-event="cta_click" data-button-name="office_order" data-page-section="office">Обсудить подписку</a></section>
+  </main>
+  <footer class="site-foot"><div class="container footer-inner">
+    <div><a class="wordmark" href="index.html"><img src="img/icon.svg" width="32" height="32" alt=""><span translate="no">Лепесток 24<small>ЦВЕТОЧНАЯ МАСТЕРСКАЯ</small></span></a><address>г. Новоозёрск, ул. Цветочная, д. 24</address></div>
+    <div><div class="footer-links"><a href="privacy.html">Конфиденциальность</a><a class="text-link" href="mailto:order@lepestok24.example" data-event="contact_click" data-contact-type="email">order@lepestok24.example</a></div><p class="small">Ссылки на соцсети мастерской появятся после публикации.</p></div>
+  </div></footer>
+</body>
+</html>
