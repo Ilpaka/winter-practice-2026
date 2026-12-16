@@ -6,8 +6,8 @@
 
 Публикация сайта подтверждена прямыми HTTP GET к публичному корню и девяти HTML-страницам. Они вернули статус 200.
 
-На Vercel опубликован коммит `c4d20f8` с Measurement ID веб-потока GA4 `G-CNLJ1MD36N` и подключённым приёмником. При проверке по ссылке U-01 в Realtime видны по одному событию `generate_lead` и `form_error`, а также `form_start`, `cta_click`, `page_view` и `scroll`. При первоначальной проверке потока также наблюдались `first_visit` и `session_start`. [Сайт на Vercel](https://lepestok24-practice.vercel.app/)
+На Vercel опубликован коммит `eaa458b` с веб-потоком GA4 `G-CNLJ1MD36N` и подключённым приёмником. При исходной проверке по ссылке U-01 на коммите `c4d20f8` в Realtime видны по одному событию `generate_lead` и `form_error`, а также `form_start`, `cta_click`, `page_view` и `scroll`. При первоначальной проверке потока также наблюдались `first_visit` и `session_start`. [Сайт на Vercel](https://lepestok24-practice.vercel.app/)
 
-В списке специальных параметров уровня события в GA4 видны семь новых записей (`button_name`, `page_section`, `filter_value`, `delivery_zone`, `wrap_type`, `lead_zone` и `messenger`). В списке недавних событий в админке записей пока нет. Ключевые события ещё не настроены.
+В списке специальных параметров уровня события в GA4 видны семь новых записей (`button_name`, `page_section`, `filter_value`, `delivery_zone`, `wrap_type`, `lead_zone` и `messenger`). `generate_lead`, `contact_click` и `messenger_click` впервые отмечены ключевыми без значения по умолчанию. Отсчёт ключевых событий начинается с включения этой настройки.
 
-Проверка событий в DebugView, переход из реальной публикации, короткие ссылки и QR опубликованного сайта пока не подтверждены.
+В новой заявке по U-01 из `leads!A3` проверены источник `instagram` и кампания `mothers_day_nov_2026`. Событие этой заявки в GA4 и параметры в DebugView не проверены. Переход из реальной публикации, короткие ссылки и QR опубликованного сайта пока не подтверждены.

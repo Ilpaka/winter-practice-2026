@@ -82,15 +82,36 @@
     const bytes = new TextEncoder().encode(JSON.stringify(payload));
     const hash = [...new Uint8Array(await crypto.subtle.digest('SHA-256', bytes))]
       .map((byte) => byte.toString(16).padStart(2, '0')).join('');
-    let stored = pendingInMemory || {};
-    try { stored = JSON.parse(sessionStorage.getItem('lepestok_pending') || 'null') || stored; } catch { /* Use memory. */ }
-    if (stored.hash === hash && /^REQ-[a-f0-9-]{36}$/i.test(stored.id)) {
+    if (pendingInMemory?.hash === hash) {
+      return { id: pendingInMemory.id, recover: true };
+    }
+    let stored;
+    try { stored = JSON.parse(sessionStorage.getItem('lepestok_pending')); } catch { /* Use memory. */ }
+    if (stored?.hash === hash && /^REQ-[a-f0-9-]{36}$/i.test(stored.id)) {
+      pendingInMemory = { hash, id: stored.id };
       return { id: stored.id, recover: true };
     }
     const id = 'REQ-' + crypto.randomUUID();
     pendingInMemory = { hash, id };
     try { sessionStorage.setItem('lepestok_pending', JSON.stringify(pendingInMemory)); } catch { /* Use memory. */ }
     return { id, recover: false };
+  }
+
+  async function sendAttempt(payload, requestId, recover) {
+    const body = JSON.stringify({ ...payload, request_id: requestId, recover });
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 25000);
+    try {
+      const response = await fetch(serviceUrl, {
+        method: 'POST', credentials: 'omit', signal: controller.signal, body
+      });
+      return response.ok ? await response.json() : null;
+    } catch {
+      // The order may already be saved even if the response could not be read.
+      return undefined;
+    } finally {
+      clearTimeout(timeout);
+    }
   }
 
   form.addEventListener('input', ({ target }) => {
@@ -127,17 +148,13 @@
     submitButton.disabled = true;
     submitButton.textContent = 'Отправляем…';
     form.setAttribute('aria-busy', 'true');
-    const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), 25000);
     try {
       const attempt = await getAttempt(payload);
       fields.request_id.value = attempt.id;
-      const response = await fetch(serviceUrl, {
-        method: 'POST', credentials: 'omit', signal: controller.signal,
-        body: JSON.stringify({ ...payload, request_id: attempt.id, recover: attempt.recover })
-      });
-      if (!response.ok) throw new Error('HTTP');
-      const result = await response.json();
+      let result = await sendAttempt(payload, attempt.id, attempt.recover);
+      if (result === undefined || (result?.ok === false && ['busy', 'storage'].includes(result.error))) {
+        result = await sendAttempt(payload, attempt.id, true);
+      }
       if (result?.ok !== true || result.request_id !== attempt.id) {
         const input = result?.error === 'invalid_field' && fields[result.field];
         if (input && document.getElementById(input.name + '-error')) {
@@ -162,7 +179,6 @@
       notice.textContent = 'Не удалось подтвердить приём заявки. Повторите отправку с теми же данными, чтобы проверить результат.';
       window.lepestokEvent('form_error', { field_name: 'form', error_type: 'server' });
     } finally {
-      clearTimeout(timeout);
       form.removeAttribute('aria-busy');
       if (submitButton.textContent !== 'Заявка отправлена') {
         submitButton.disabled = false;
