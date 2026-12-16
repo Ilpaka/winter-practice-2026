@@ -1,6 +1,6 @@
 # События GA4
 
-Подключение и единственный вызов `gtag('event', …)` находятся в [analytics.js](../js/analytics.js#L43). Без своего ID события доступны для локальной проверки через `lepestok:analytics` в браузере.
+Production-конфигурация сайта на коммите `171ad6c` содержит Measurement ID веб-потока GA4 `G-CNLJ1MD36N`. Подключение тега и единственный вызов `gtag('event', …)` находятся в [analytics.js](../js/analytics.js#L29).
 
 | Событие | Где и когда вызывается | Параметры и пример |
 | --- | --- | --- |
@@ -27,6 +27,8 @@
 
 Для готовых букетов точные цены неизвестны. В событиях карточек `items[].price` и `value` ждут исходных данных, как и `value` для заявок на готовый артикул. Во внешних ссылках нужны проверенные адреса соцсетей и мессенджеров.
 
-Пользовательские параметры уровня события: `button_name`, `page_section`, `filter_value`, `delivery_zone`, `wrap_type`, `lead_zone`, `messenger`. Ключевые события: `generate_lead`, `contact_click`, `messenger_click`. Настройка выполняется в новом ресурсе после подключения тега.
+В списке специальных параметров уровня события в GA4 видны `button_name`, `page_section`, `filter_value`, `delivery_zone`, `wrap_type`, `lead_zone` и `messenger`. Список недавних событий в админке пока пуст. Ключевые события `generate_lead`, `contact_click` и `messenger_click` ещё не настроены.
 
-Локальные вызовы проверяются подпиской `document.addEventListener('lepestok:analytics', ({ detail }) => console.log(detail))`. Приёмка в DebugView требует нового ресурса.
+Realtime показал одного пользователя, `page_view` на главной и в каталоге, `cta_click`, `first_visit` и `session_start`. При попытке отправить пустую форму сайт показал ошибки и перевёл фокус в поле имени. Поступление `form_error` в GA4 и проверка событий в DebugView пока не подтверждены.
+
+Локальные вызовы проверяются подпиской `document.addEventListener('lepestok:analytics', ({ detail }) => console.log(detail))`.

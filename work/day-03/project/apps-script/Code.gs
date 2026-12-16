@@ -76,7 +76,7 @@ function inspectOrder(raw) {
     utm_content: 'not_set', utm_term: 'not_set'
   };
   for (const [key, fallback] of Object.entries(defaultUtm)) {
-    values[key] ||= fallback;
+    if (!values[key]) values[key] = fallback;
     if (!/^[a-z0-9_]{1,100}$/.test(values[key]) ||
         (key === 'utm_medium' && !MEDIA.includes(values[key]))) return { error: 'invalid_field', field: key };
   }
