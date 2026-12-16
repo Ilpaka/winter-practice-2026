@@ -62,20 +62,23 @@
 
   const filters = document.querySelector('#filters');
   if (filters) {
-    const { category, price } = filters.elements;
+    const { category, price, color } = filters.elements;
     const cards = [...document.querySelectorAll('#catalog-cards .card')];
     const query = new URLSearchParams(location.search);
-    if ([...category.options].some(({ value }) => value === query.get('category'))) category.value = query.get('category');
-    if ([...price.options].some(({ value }) => value === query.get('price'))) price.value = query.get('price');
+    for (const select of filters.elements) {
+      const selected = query.get(select.name);
+      if ([...select.options].some(({ value }) => value === selected)) select.value = selected;
+    }
     function filter() {
       let visible = 0;
       for (const card of cards) {
         const matches = (!category.value || card.dataset.category === category.value) &&
-          (!price.value || Number(card.dataset.priceFloor) <= Number(price.value));
+          (!price.value || Number(card.querySelector('[data-item-price]').value) <= Number(price.value)) &&
+          (!color.value || card.dataset.color === color.value);
         card.hidden = !matches;
         if (matches) visible += 1;
       }
-      document.querySelector('#catalog-count').textContent = visible ? 'Найдено букетов: ' + visible : 'По этим условиям ничего нет. Измените категорию или цену.';
+      document.querySelector('#catalog-count').textContent = visible ? 'Найдено букетов: ' + visible : 'По этим условиям ничего нет. Измените фильтры.';
     }
     filters.addEventListener('change', ({ target }) => {
       const url = new URL(location.href);
@@ -89,7 +92,7 @@
   }
   document.querySelectorAll('[data-item-id]').forEach((card) => {
     const itemId = card.dataset.itemId;
-    // The specification supplies category minimums only. Do not send an invented item price.
+    // Sample catalog prices do not enter analytics.
     const parameters = { items: [{ item_id: itemId, item_name: 'Букет ' + itemId }], currency: 'RUB' };
     card.querySelector('[data-item-details]').addEventListener('toggle', (event) => {
       if (event.target.open) window.lepestokEvent('view_item', parameters);

@@ -11,10 +11,10 @@ Production-конфигурация сайта на коммите `eaa458b` с�
 | `form_start` | GA4 Enhanced measurement, первое взаимодействие с формой | `form_id=order-form` |
 | `form_submit` | GA4 Enhanced measurement, отправка формы | `form_id=order-form`. Поддержку AJAX формы потоком нужно проверить отдельно. |
 | `generate_lead` | Подтверждённый ответ с тем же ID в [form.js](../js/form.js#L158) | `lead_item_id=CUSTOM`, `lead_zone=center`, `currency=RUB`, `value=2340` для CUSTOM |
-| `cta_click` | Атрибуты кнопок, [analytics.js](../js/analytics.js#L54), карточки в [site.js](../js/site.js#L99) | `button_name=choose_bouquet`, `page_section=hero` |
-| `catalog_filter` | Ссылка категории на главной, [analytics.js](../js/analytics.js#L55), смена фильтра в [site.js](../js/site.js#L85) | `filter_type=category`, `filter_value=mom` |
-| `view_item` | Открытие деталей букета в [site.js](../js/site.js#L95) | `items=[{item_id:"B-01",item_name:"Букет B-01"}]`, `currency=RUB` |
-| `select_item` | Кнопка «Заказать» у карточки в [site.js](../js/site.js#L98) | `items=[{item_id:"B-01",item_name:"Букет B-01"}]`, `currency=RUB` |
+| `cta_click` | Атрибуты кнопок, [analytics.js](../js/analytics.js#L54), карточки в [site.js](../js/site.js#L102) | `button_name=choose_bouquet`, `page_section=hero` |
+| `catalog_filter` | Ссылка категории на главной, [analytics.js](../js/analytics.js#L55), смена фильтра в [site.js](../js/site.js#L83) | `filter_type=category`, `filter_value=mom`. Для цвета пример — `filter_type=color`, `filter_value=pink`. |
+| `view_item` | Открытие деталей букета в [site.js](../js/site.js#L97) | `items=[{item_id:"B-01",item_name:"Букет B-01"}]`, `currency=RUB` |
+| `select_item` | Кнопка «Заказать» у карточки в [site.js](../js/site.js#L100) | `items=[{item_id:"B-01",item_name:"Букет B-01"}]`, `currency=RUB` |
 | `bouquet_build` | Изменение допустимого состава в [site.js](../js/site.js#L46) | `stems_count=11`, `wrap_type=kraft`, `total_price=2340` |
 | `delivery_calc` | Нажатие «Рассчитать» в [site.js](../js/site.js#L110) | `delivery_zone=center`, `delivery_price=300` |
 | `promo_copy` | Успешное копирование в [site.js](../js/site.js#L119) | `promo_code=MAMA10` |
@@ -25,7 +25,7 @@ Production-конфигурация сайта на коммите `eaa458b` с�
 | `map_open` (по выбору) | [Обработчик](../js/analytics.js#L59) готов, нужна подтверждённая точка | `map_service=yandex` |
 | `gallery_view` (по выбору) | Запланировано после получения фотографий карточек | `item_id=B-01` |
 
-Для готовых букетов точные цены неизвестны. В событиях карточек `items[].price` и `value` ждут исходных данных, как и `value` для заявок на готовый артикул. Во внешних ссылках нужны проверенные адреса соцсетей и мессенджеров.
+Учебные цены готовых букетов используются в каталоге и его фильтре. В событиях карточек и заявках на готовый букет цена не передаётся. Во внешних ссылках нужны проверенные адреса соцсетей и мессенджеров.
 
 В списке специальных параметров уровня события в GA4 видны `button_name`, `page_section`, `filter_value`, `delivery_zone`, `wrap_type`, `lead_zone` и `messenger`. События `generate_lead`, `contact_click` и `messenger_click` впервые отмечены ключевыми без значения по умолчанию. Отсчёт ключевых событий начинается с включения этой настройки.
 

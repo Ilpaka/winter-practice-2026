@@ -31,155 +31,155 @@
   <main class="container" id="content">
     <section>
       <p class="kicker">Готовые букеты</p><h1>Каталог</h1>
-      <p class="lead">В каталоге указаны цены категорий «от». Характеристики и точную стоимость отдельных букетов уточнит менеджер.</p>
+      <p class="lead">Цены, состав, размеры и цвета в карточках приведены для учебного каталога.</p>
       <form class="filters panel" id="filters">
         <label>Категория<select name="category"><option value="">Все категории</option><option value="mom">Маме</option><option value="mono">Моно</option><option value="signature">Авторские</option><option value="basket">Корзины</option></select></label>
-        <label>Цена категории «от»<select name="price"><option value="">Любая</option><option value="3000">До 3 000 ₽</option><option value="5000">До 5 000 ₽</option><option value="6000">До 6 000 ₽</option></select></label>
-        <label>Цвет<select name="color" disabled aria-describedby="color-help"><option>Уточняется</option></select><span class="hint" id="color-help">Нужны данные о цветах артикулов.</span></label>
+        <label>Цена<select name="price"><option value="">Любая</option><option value="3000">До 3 000 ₽</option><option value="5000">До 5 000 ₽</option><option value="6000">До 6 000 ₽</option><option value="8000">До 8 000 ₽</option><option value="10000">До 10 000 ₽</option></select></label>
+        <label>Цвет<select name="color"><option value="">Любой цвет</option><option value="white">Белый</option><option value="pink">Розовый</option><option value="red">Красный</option><option value="peach">Персиковый</option><option value="yellow">Жёлтый</option><option value="lilac">Сиреневый</option><option value="mixed">Разноцветный</option></select></label>
       </form>
       <p aria-live="polite" id="catalog-count"></p>
-      <div class="products" id="catalog-cards"><article class="card" data-category="mom" data-item-id="B-01" data-price-floor="2900">
+      <div class="products" id="catalog-cards"><article class="card" data-category="mom" data-item-id="B-01" data-color="pink">
     <span class="pill">Маме</span><h3>Букет B-01</h3>
-    <p>Категория от 2 900 ₽</p>
-    <details data-item-details><summary>О букете B-01</summary><p>Состав, размер, цвет и точную цену нужно уточнить при подтверждении заявки.</p></details>
+    <p><data data-item-price value="2900">2 900 ₽</data> · Розовый</p>
+    <details data-item-details><summary>О букете B-01</summary><p>9 пионовидных роз и эвкалипт.<br>Ширина × высота: 30 × 42 см.</p></details>
     <a class="button secondary" href="contacts.html?item=B-01" data-order-item aria-label="Заказать букет B-01">Заказать</a>
   </article>
-<article class="card" data-category="mom" data-item-id="B-02" data-price-floor="2900">
+<article class="card" data-category="mom" data-item-id="B-02" data-color="white">
     <span class="pill">Маме</span><h3>Букет B-02</h3>
-    <p>Категория от 2 900 ₽</p>
-    <details data-item-details><summary>О букете B-02</summary><p>Состав, размер, цвет и точную цену нужно уточнить при подтверждении заявки.</p></details>
+    <p><data data-item-price value="3200">3 200 ₽</data> · Белый</p>
+    <details data-item-details><summary>О букете B-02</summary><p>5 веток эустомы, 5 роз и эвкалипт.<br>Ширина × высота: 30 × 45 см.</p></details>
     <a class="button secondary" href="contacts.html?item=B-02" data-order-item aria-label="Заказать букет B-02">Заказать</a>
   </article>
-<article class="card" data-category="mom" data-item-id="B-03" data-price-floor="2900">
+<article class="card" data-category="mom" data-item-id="B-03" data-color="peach">
     <span class="pill">Маме</span><h3>Букет B-03</h3>
-    <p>Категория от 2 900 ₽</p>
-    <details data-item-details><summary>О букете B-03</summary><p>Состав, размер, цвет и точную цену нужно уточнить при подтверждении заявки.</p></details>
+    <p><data data-item-price value="3500">3 500 ₽</data> · Персиковый</p>
+    <details data-item-details><summary>О букете B-03</summary><p>9 персиковых роз и 3 ветки альстромерии.<br>Ширина × высота: 32 × 45 см.</p></details>
     <a class="button secondary" href="contacts.html?item=B-03" data-order-item aria-label="Заказать букет B-03">Заказать</a>
   </article>
-<article class="card" data-category="mom" data-item-id="B-04" data-price-floor="2900">
+<article class="card" data-category="mom" data-item-id="B-04" data-color="lilac">
     <span class="pill">Маме</span><h3>Букет B-04</h3>
-    <p>Категория от 2 900 ₽</p>
-    <details data-item-details><summary>О букете B-04</summary><p>Состав, размер, цвет и точную цену нужно уточнить при подтверждении заявки.</p></details>
+    <p><data data-item-price value="3800">3 800 ₽</data> · Сиреневый</p>
+    <details data-item-details><summary>О букете B-04</summary><p>7 веток сиреневой эустомы и 3 ветки статицы.<br>Ширина × высота: 33 × 45 см.</p></details>
     <a class="button secondary" href="contacts.html?item=B-04" data-order-item aria-label="Заказать букет B-04">Заказать</a>
   </article>
-<article class="card" data-category="mom" data-item-id="B-05" data-price-floor="2900">
+<article class="card" data-category="mom" data-item-id="B-05" data-color="yellow">
     <span class="pill">Маме</span><h3>Букет B-05</h3>
-    <p>Категория от 2 900 ₽</p>
-    <details data-item-details><summary>О букете B-05</summary><p>Состав, размер, цвет и точную цену нужно уточнить при подтверждении заявки.</p></details>
+    <p><data data-item-price value="4100">4 100 ₽</data> · Жёлтый</p>
+    <details data-item-details><summary>О букете B-05</summary><p>5 подсолнухов и 5 веток жёлтой хризантемы.<br>Ширина × высота: 35 × 48 см.</p></details>
     <a class="button secondary" href="contacts.html?item=B-05" data-order-item aria-label="Заказать букет B-05">Заказать</a>
   </article>
-<article class="card" data-category="mom" data-item-id="B-06" data-price-floor="2900">
+<article class="card" data-category="mom" data-item-id="B-06" data-color="mixed">
     <span class="pill">Маме</span><h3>Букет B-06</h3>
-    <p>Категория от 2 900 ₽</p>
-    <details data-item-details><summary>О букете B-06</summary><p>Состав, размер, цвет и точную цену нужно уточнить при подтверждении заявки.</p></details>
+    <p><data data-item-price value="4400">4 400 ₽</data> · Разноцветный</p>
+    <details data-item-details><summary>О букете B-06</summary><p>5 роз, 5 веток эустомы, 3 ветки хризантемы и эвкалипт.<br>Ширина × высота: 36 × 50 см.</p></details>
     <a class="button secondary" href="contacts.html?item=B-06" data-order-item aria-label="Заказать букет B-06">Заказать</a>
   </article>
-<article class="card" data-category="mono" data-item-id="B-07" data-price-floor="1900">
+<article class="card" data-category="mono" data-item-id="B-07" data-color="white">
     <span class="pill">Моно</span><h3>Букет B-07</h3>
-    <p>Категория от 1 900 ₽</p>
-    <details data-item-details><summary>О букете B-07</summary><p>Состав, размер, цвет и точную цену нужно уточнить при подтверждении заявки.</p></details>
+    <p><data data-item-price value="1900">1 900 ₽</data> · Белый</p>
+    <details data-item-details><summary>О букете B-07</summary><p>7 веток белой хризантемы.<br>Ширина × высота: 25 × 38 см.</p></details>
     <a class="button secondary" href="contacts.html?item=B-07" data-order-item aria-label="Заказать букет B-07">Заказать</a>
   </article>
-<article class="card" data-category="mono" data-item-id="B-08" data-price-floor="1900">
+<article class="card" data-category="mono" data-item-id="B-08" data-color="red">
     <span class="pill">Моно</span><h3>Букет B-08</h3>
-    <p>Категория от 1 900 ₽</p>
-    <details data-item-details><summary>О букете B-08</summary><p>Состав, размер, цвет и точную цену нужно уточнить при подтверждении заявки.</p></details>
+    <p><data data-item-price value="2200">2 200 ₽</data> · Красный</p>
+    <details data-item-details><summary>О букете B-08</summary><p>9 красных роз.<br>Ширина × высота: 25 × 45 см.</p></details>
     <a class="button secondary" href="contacts.html?item=B-08" data-order-item aria-label="Заказать букет B-08">Заказать</a>
   </article>
-<article class="card" data-category="mono" data-item-id="B-09" data-price-floor="1900">
+<article class="card" data-category="mono" data-item-id="B-09" data-color="pink">
     <span class="pill">Моно</span><h3>Букет B-09</h3>
-    <p>Категория от 1 900 ₽</p>
-    <details data-item-details><summary>О букете B-09</summary><p>Состав, размер, цвет и точную цену нужно уточнить при подтверждении заявки.</p></details>
+    <p><data data-item-price value="2600">2 600 ₽</data> · Розовый</p>
+    <details data-item-details><summary>О букете B-09</summary><p>9 розовых кустовых роз.<br>Ширина × высота: 28 × 42 см.</p></details>
     <a class="button secondary" href="contacts.html?item=B-09" data-order-item aria-label="Заказать букет B-09">Заказать</a>
   </article>
-<article class="card" data-category="mono" data-item-id="B-10" data-price-floor="1900">
+<article class="card" data-category="mono" data-item-id="B-10" data-color="peach">
     <span class="pill">Моно</span><h3>Букет B-10</h3>
-    <p>Категория от 1 900 ₽</p>
-    <details data-item-details><summary>О букете B-10</summary><p>Состав, размер, цвет и точную цену нужно уточнить при подтверждении заявки.</p></details>
+    <p><data data-item-price value="2900">2 900 ₽</data> · Персиковый</p>
+    <details data-item-details><summary>О букете B-10</summary><p>11 персиковых роз.<br>Ширина × высота: 30 × 45 см.</p></details>
     <a class="button secondary" href="contacts.html?item=B-10" data-order-item aria-label="Заказать букет B-10">Заказать</a>
   </article>
-<article class="card" data-category="mono" data-item-id="B-11" data-price-floor="1900">
+<article class="card" data-category="mono" data-item-id="B-11" data-color="yellow">
     <span class="pill">Моно</span><h3>Букет B-11</h3>
-    <p>Категория от 1 900 ₽</p>
-    <details data-item-details><summary>О букете B-11</summary><p>Состав, размер, цвет и точную цену нужно уточнить при подтверждении заявки.</p></details>
+    <p><data data-item-price value="3200">3 200 ₽</data> · Жёлтый</p>
+    <details data-item-details><summary>О букете B-11</summary><p>11 веток жёлтой хризантемы.<br>Ширина × высота: 30 × 40 см.</p></details>
     <a class="button secondary" href="contacts.html?item=B-11" data-order-item aria-label="Заказать букет B-11">Заказать</a>
   </article>
-<article class="card" data-category="mono" data-item-id="B-12" data-price-floor="1900">
+<article class="card" data-category="mono" data-item-id="B-12" data-color="lilac">
     <span class="pill">Моно</span><h3>Букет B-12</h3>
-    <p>Категория от 1 900 ₽</p>
-    <details data-item-details><summary>О букете B-12</summary><p>Состав, размер, цвет и точную цену нужно уточнить при подтверждении заявки.</p></details>
+    <p><data data-item-price value="3600">3 600 ₽</data> · Сиреневый</p>
+    <details data-item-details><summary>О букете B-12</summary><p>11 веток сиреневой эустомы.<br>Ширина × высота: 32 × 45 см.</p></details>
     <a class="button secondary" href="contacts.html?item=B-12" data-order-item aria-label="Заказать букет B-12">Заказать</a>
   </article>
-<article class="card" data-category="signature" data-item-id="B-13" data-price-floor="4500">
+<article class="card" data-category="signature" data-item-id="B-13" data-color="white">
     <span class="pill">Авторские</span><h3>Букет B-13</h3>
-    <p>Категория от 4 500 ₽</p>
-    <details data-item-details><summary>О букете B-13</summary><p>Состав, размер, цвет и точную цену нужно уточнить при подтверждении заявки.</p></details>
+    <p><data data-item-price value="4500">4 500 ₽</data> · Белый</p>
+    <details data-item-details><summary>О букете B-13</summary><p>11 белых роз, 5 веток эустомы и эвкалипт.<br>Ширина × высота: 36 × 48 см.</p></details>
     <a class="button secondary" href="contacts.html?item=B-13" data-order-item aria-label="Заказать букет B-13">Заказать</a>
   </article>
-<article class="card" data-category="signature" data-item-id="B-14" data-price-floor="4500">
+<article class="card" data-category="signature" data-item-id="B-14" data-color="pink">
     <span class="pill">Авторские</span><h3>Букет B-14</h3>
-    <p>Категория от 4 500 ₽</p>
-    <details data-item-details><summary>О букете B-14</summary><p>Состав, размер, цвет и точную цену нужно уточнить при подтверждении заявки.</p></details>
+    <p><data data-item-price value="4900">4 900 ₽</data> · Розовый</p>
+    <details data-item-details><summary>О букете B-14</summary><p>11 пионовидных роз, 5 веток альстромерии и эвкалипт.<br>Ширина × высота: 38 × 48 см.</p></details>
     <a class="button secondary" href="contacts.html?item=B-14" data-order-item aria-label="Заказать букет B-14">Заказать</a>
   </article>
-<article class="card" data-category="signature" data-item-id="B-15" data-price-floor="4500">
+<article class="card" data-category="signature" data-item-id="B-15" data-color="red">
     <span class="pill">Авторские</span><h3>Букет B-15</h3>
-    <p>Категория от 4 500 ₽</p>
-    <details data-item-details><summary>О букете B-15</summary><p>Состав, размер, цвет и точную цену нужно уточнить при подтверждении заявки.</p></details>
+    <p><data data-item-price value="5400">5 400 ₽</data> · Красный</p>
+    <details data-item-details><summary>О букете B-15</summary><p>15 красных роз, 5 веток гиперикума и зелень.<br>Ширина × высота: 39 × 50 см.</p></details>
     <a class="button secondary" href="contacts.html?item=B-15" data-order-item aria-label="Заказать букет B-15">Заказать</a>
   </article>
-<article class="card" data-category="signature" data-item-id="B-16" data-price-floor="4500">
+<article class="card" data-category="signature" data-item-id="B-16" data-color="peach">
     <span class="pill">Авторские</span><h3>Букет B-16</h3>
-    <p>Категория от 4 500 ₽</p>
-    <details data-item-details><summary>О букете B-16</summary><p>Состав, размер, цвет и точную цену нужно уточнить при подтверждении заявки.</p></details>
+    <p><data data-item-price value="5900">5 900 ₽</data> · Персиковый</p>
+    <details data-item-details><summary>О букете B-16</summary><p>15 персиковых роз, 5 веток эустомы и эвкалипт.<br>Ширина × высота: 40 × 50 см.</p></details>
     <a class="button secondary" href="contacts.html?item=B-16" data-order-item aria-label="Заказать букет B-16">Заказать</a>
   </article>
-<article class="card" data-category="signature" data-item-id="B-17" data-price-floor="4500">
+<article class="card" data-category="signature" data-item-id="B-17" data-color="lilac">
     <span class="pill">Авторские</span><h3>Букет B-17</h3>
-    <p>Категория от 4 500 ₽</p>
-    <details data-item-details><summary>О букете B-17</summary><p>Состав, размер, цвет и точную цену нужно уточнить при подтверждении заявки.</p></details>
+    <p><data data-item-price value="6400">6 400 ₽</data> · Сиреневый</p>
+    <details data-item-details><summary>О букете B-17</summary><p>11 сиреневых роз, 7 веток эустомы и 5 веток статицы.<br>Ширина × высота: 42 × 52 см.</p></details>
     <a class="button secondary" href="contacts.html?item=B-17" data-order-item aria-label="Заказать букет B-17">Заказать</a>
   </article>
-<article class="card" data-category="signature" data-item-id="B-18" data-price-floor="4500">
+<article class="card" data-category="signature" data-item-id="B-18" data-color="mixed">
     <span class="pill">Авторские</span><h3>Букет B-18</h3>
-    <p>Категория от 4 500 ₽</p>
-    <details data-item-details><summary>О букете B-18</summary><p>Состав, размер, цвет и точную цену нужно уточнить при подтверждении заявки.</p></details>
+    <p><data data-item-price value="6900">6 900 ₽</data> · Разноцветный</p>
+    <details data-item-details><summary>О букете B-18</summary><p>9 роз, 7 веток эустомы, 7 веток хризантемы и зелень.<br>Ширина × высота: 45 × 54 см.</p></details>
     <a class="button secondary" href="contacts.html?item=B-18" data-order-item aria-label="Заказать букет B-18">Заказать</a>
   </article>
-<article class="card" data-category="basket" data-item-id="B-19" data-price-floor="5900">
+<article class="card" data-category="basket" data-item-id="B-19" data-color="white">
     <span class="pill">Корзины</span><h3>Букет B-19</h3>
-    <p>Категория от 5 900 ₽</p>
-    <details data-item-details><summary>О букете B-19</summary><p>Состав, размер, цвет и точную цену нужно уточнить при подтверждении заявки.</p></details>
+    <p><data data-item-price value="5900">5 900 ₽</data> · Белый</p>
+    <details data-item-details><summary>О букете B-19</summary><p>11 белых роз, 7 веток эустомы и эвкалипт.<br>Ширина × высота: 34 × 30 см.</p></details>
     <a class="button secondary" href="contacts.html?item=B-19" data-order-item aria-label="Заказать букет B-19">Заказать</a>
   </article>
-<article class="card" data-category="basket" data-item-id="B-20" data-price-floor="5900">
+<article class="card" data-category="basket" data-item-id="B-20" data-color="pink">
     <span class="pill">Корзины</span><h3>Букет B-20</h3>
-    <p>Категория от 5 900 ₽</p>
-    <details data-item-details><summary>О букете B-20</summary><p>Состав, размер, цвет и точную цену нужно уточнить при подтверждении заявки.</p></details>
+    <p><data data-item-price value="6400">6 400 ₽</data> · Розовый</p>
+    <details data-item-details><summary>О букете B-20</summary><p>13 пионовидных роз, 7 веток альстромерии и зелень.<br>Ширина × высота: 36 × 31 см.</p></details>
     <a class="button secondary" href="contacts.html?item=B-20" data-order-item aria-label="Заказать букет B-20">Заказать</a>
   </article>
-<article class="card" data-category="basket" data-item-id="B-21" data-price-floor="5900">
+<article class="card" data-category="basket" data-item-id="B-21" data-color="red">
     <span class="pill">Корзины</span><h3>Букет B-21</h3>
-    <p>Категория от 5 900 ₽</p>
-    <details data-item-details><summary>О букете B-21</summary><p>Состав, размер, цвет и точную цену нужно уточнить при подтверждении заявки.</p></details>
+    <p><data data-item-price value="6900">6 900 ₽</data> · Красный</p>
+    <details data-item-details><summary>О букете B-21</summary><p>17 красных роз, 7 веток гиперикума и эвкалипт.<br>Ширина × высота: 38 × 32 см.</p></details>
     <a class="button secondary" href="contacts.html?item=B-21" data-order-item aria-label="Заказать букет B-21">Заказать</a>
   </article>
-<article class="card" data-category="basket" data-item-id="B-22" data-price-floor="5900">
+<article class="card" data-category="basket" data-item-id="B-22" data-color="yellow">
     <span class="pill">Корзины</span><h3>Букет B-22</h3>
-    <p>Категория от 5 900 ₽</p>
-    <details data-item-details><summary>О букете B-22</summary><p>Состав, размер, цвет и точную цену нужно уточнить при подтверждении заявки.</p></details>
+    <p><data data-item-price value="7400">7 400 ₽</data> · Жёлтый</p>
+    <details data-item-details><summary>О букете B-22</summary><p>7 подсолнухов, 9 веток жёлтой хризантемы и зелень.<br>Ширина × высота: 40 × 34 см.</p></details>
     <a class="button secondary" href="contacts.html?item=B-22" data-order-item aria-label="Заказать букет B-22">Заказать</a>
   </article>
-<article class="card" data-category="basket" data-item-id="B-23" data-price-floor="5900">
+<article class="card" data-category="basket" data-item-id="B-23" data-color="lilac">
     <span class="pill">Корзины</span><h3>Букет B-23</h3>
-    <p>Категория от 5 900 ₽</p>
-    <details data-item-details><summary>О букете B-23</summary><p>Состав, размер, цвет и точную цену нужно уточнить при подтверждении заявки.</p></details>
+    <p><data data-item-price value="7900">7 900 ₽</data> · Сиреневый</p>
+    <details data-item-details><summary>О букете B-23</summary><p>13 сиреневых роз, 9 веток эустомы и 5 веток статицы.<br>Ширина × высота: 42 × 35 см.</p></details>
     <a class="button secondary" href="contacts.html?item=B-23" data-order-item aria-label="Заказать букет B-23">Заказать</a>
   </article>
-<article class="card" data-category="basket" data-item-id="B-24" data-price-floor="5900">
+<article class="card" data-category="basket" data-item-id="B-24" data-color="mixed">
     <span class="pill">Корзины</span><h3>Букет B-24</h3>
-    <p>Категория от 5 900 ₽</p>
-    <details data-item-details><summary>О букете B-24</summary><p>Состав, размер, цвет и точную цену нужно уточнить при подтверждении заявки.</p></details>
+    <p><data data-item-price value="8900">8 900 ₽</data> · Разноцветный</p>
+    <details data-item-details><summary>О букете B-24</summary><p>13 роз, 9 веток хризантемы, 7 веток эустомы и зелень.<br>Ширина × высота: 44 × 36 см.</p></details>
     <a class="button secondary" href="contacts.html?item=B-24" data-order-item aria-label="Заказать букет B-24">Заказать</a>
   </article></div>
     </section>
