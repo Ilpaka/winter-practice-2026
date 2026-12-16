@@ -24,6 +24,7 @@
 - [Журнал запросов к нейросети](docs/prompts.md)
 - [Карта событий](docs/events.md)
 - [Реестр UTM](docs/utm.csv)
+- [Испытания И-01–И-13 и результаты проверок](docs/acceptance.md)
 - [Источники изображений](docs/images.md)
 - [Приёмник Apps Script](apps-script/Code.gs)
 
