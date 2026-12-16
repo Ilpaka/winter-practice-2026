@@ -6,8 +6,8 @@
 
 Публикация сайта подтверждена прямыми HTTP GET к публичному корню и девяти HTML-страницам. Они вернули статус 200.
 
-На Vercel опубликован коммит `171ad6c`. Production-конфигурация содержит Measurement ID нового веб-потока GA4 `G-CNLJ1MD36N`. Realtime нового ресурса показал одного пользователя, `page_view` на главной и в каталоге, `cta_click`, `first_visit` и `session_start`. [Сайт на Vercel](https://lepestok24-practice.vercel.app/)
+На Vercel опубликован коммит `c4d20f8` с Measurement ID веб-потока GA4 `G-CNLJ1MD36N` и подключённым приёмником. При проверке по ссылке U-01 в Realtime видны по одному событию `generate_lead` и `form_error`, а также `form_start`, `cta_click`, `page_view` и `scroll`. При первоначальной проверке потока также наблюдались `first_visit` и `session_start`. [Сайт на Vercel](https://lepestok24-practice.vercel.app/)
 
 В списке специальных параметров уровня события в GA4 видны семь новых записей (`button_name`, `page_section`, `filter_value`, `delivery_zone`, `wrap_type`, `lead_zone` и `messenger`). В списке недавних событий в админке записей пока нет. Ключевые события ещё не настроены.
 
-Поступление `form_error` в GA4, проверка событий в DebugView, переход из реальной соцсети, короткие ссылки и QR опубликованного сайта пока не подтверждены.
+Проверка событий в DebugView, переход из реальной публикации, короткие ссылки и QR опубликованного сайта пока не подтверждены.
