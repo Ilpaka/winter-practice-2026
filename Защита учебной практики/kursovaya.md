@@ -13,7 +13,7 @@
 | Репозиторий проекта | [«Лепесток 24»](https://github.com/Ilpaka/tz-08-cvetochnaya-masterskaya-lepestok24) · [Репозиторий сдачи winter-practice-2026](https://github.com/Ilpaka/winter-practice-2026) · [Все материалы](../SDACHA.md) |
 | Сайт на Vercel | [«Лепесток 24»](https://lepestok24-practice.vercel.app/) |
 | Описание работы `docs/opisanie.md` | [Описание со скриншотами](../work/day-03/project/docs/opisanie.md) · [Опубликованное описание](https://github.com/Ilpaka/tz-08-cvetochnaya-masterskaya-lepestok24/blob/main/docs/opisanie.md) |
-| Презентация `presentation/zashchita.pdf` | [Актуальный PDF](zashchita.pdf) · [Текст доклада](rech.md) |
+| Презентация `presentation/zashchita.pdf` | [Актуальный PDF](zashchita.pdf) |
 | Таблица заявок (доступ на просмотр) | [Google Sheets · лист leads](https://docs.google.com/spreadsheets/d/1CorScvWMog4s36t9rDpHd6LEOpnbFXfwhcrwOLmZunc/edit?gid=15271562#gid=15271562). Доступ преподавателя не подтверждён. |
 | Дашборд DataLens | [«Лепесток 24» · учебные заявки](https://datalens.ru/n5rbf7ab0ov65-lepestok-24-uchebnye-zayavki). Доступ преподавателя не подтверждён. |
 | Reel с автоответом | [Рабочий Telegram-бот @bcgameslot_game](https://t.me/bcgameslot_game). Команды «УХОД» и «ОФИС» открывают страницы сайта с UTM. [Скриншот ответов](../work/day-03/project/docs/screenshots/telegram-live.jpg) · [Результаты проверки](../work/day-03/project/docs/telegram-bot.md). |

@@ -59,4 +59,4 @@
 
 ИИ использовался для подготовки страниц, стилей, скриптов, документации и иллюстраций. Работу интеграций проверяли контрольными прогонами. [Журнал запросов](prompts.md)
 
-[Репозиторий проекта](https://github.com/Ilpaka/tz-08-cvetochnaya-masterskaya-lepestok24) · [Презентация в PDF](../presentation/zashchita.pdf) · [Редактируемые слайды](../presentation/zashchita.html) · [Текст доклада](../presentation/rech.md) · [Бланк сдачи](sdacha.md)
+[Репозиторий проекта](https://github.com/Ilpaka/tz-08-cvetochnaya-masterskaya-lepestok24) · [Презентация в PDF](../presentation/zashchita.pdf) · [Редактируемые слайды](../presentation/zashchita.html) · [Бланк сдачи](sdacha.md)

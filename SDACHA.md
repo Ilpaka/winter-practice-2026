@@ -12,7 +12,6 @@
 
 - [Презентация PDF](work/day-03/project/presentation/zashchita.pdf)
 - [Редактируемая презентация HTML](work/day-03/project/presentation/zashchita.html)
-- [Текст доклада](work/day-03/project/presentation/rech.md)
 - [Заполненный бланк сдачи kursovaya.md](<Защита учебной практики/kursovaya.md>)
 - [Описание и подтверждения](work/day-03/project/docs/opisanie.md)
 - [Схема решения](work/day-03/project/docs/scheme.png)

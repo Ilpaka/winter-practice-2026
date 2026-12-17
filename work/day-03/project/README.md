@@ -4,7 +4,7 @@
 | --- | --- |
 | Сайт на Vercel | [lepestok24-practice.vercel.app](https://lepestok24-practice.vercel.app/) |
 | Описание работы | [docs/opisanie.md](docs/opisanie.md) |
-| Презентация к защите | [PDF](presentation/zashchita.pdf) · [Речь](presentation/rech.md) |
+| Презентация к защите | [PDF](presentation/zashchita.pdf) |
 | Бланк сдачи | [docs/sdacha.md](docs/sdacha.md) |
 | Репозиторий проекта | [tz-08-cvetochnaya-masterskaya-lepestok24](https://github.com/Ilpaka/tz-08-cvetochnaya-masterskaya-lepestok24) |
 | Таблица заявок | [Lepestok24 — Orders](https://docs.google.com/spreadsheets/d/1CorScvWMog4s36t9rDpHd6LEOpnbFXfwhcrwOLmZunc/edit?gid=15271562#gid=15271562) |
