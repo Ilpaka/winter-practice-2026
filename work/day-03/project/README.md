@@ -3,19 +3,33 @@
 | Материал | Адрес или состояние |
 | --- | --- |
 | Сайт на Vercel | [lepestok24-practice.vercel.app](https://lepestok24-practice.vercel.app/) |
+| Описание работы | [docs/opisanie.md](docs/opisanie.md) |
+| Презентация к защите | [PDF](presentation/zashchita.pdf) · [Речь](presentation/rech.md) |
+| Бланк сдачи | [docs/sdacha.md](docs/sdacha.md) |
 | Репозиторий проекта | [tz-08-cvetochnaya-masterskaya-lepestok24](https://github.com/Ilpaka/tz-08-cvetochnaya-masterskaya-lepestok24) |
-| Таблица заявок | [Lepestok24 — Orders](https://docs.google.com/spreadsheets/d/1CorScvWMog4s36t9rDpHd6LEOpnbFXfwhcrwOLmZunc/edit) |
+| Таблица заявок | [Lepestok24 — Orders](https://docs.google.com/spreadsheets/d/1CorScvWMog4s36t9rDpHd6LEOpnbFXfwhcrwOLmZunc/edit?gid=15271562#gid=15271562) |
 | DataLens | [Рабочая книга](https://datalens.ru/workbooks/8qcvzptilqjsq) · [Дашборд учебных заявок](https://datalens.ru/n5rbf7ab0ov65-lepestok-24-uchebnye-zayavki) |
 | Публикации Instagram, ВКонтакте, Telegram, YouTube | Ссылки не подтверждены |
-| Reel и ManyChat | Автоответы не подключены |
+| Автоответы в Telegram | [Бот](https://t.me/bcgameslot_game) · [Проверка «УХОД» и «ОФИС»](docs/telegram-bot.md) |
 
 На Vercel опубликован коммит `eaa458b` с исправлением повторной отправки формы. В production-конфигурации используется веб-поток GA4 `G-CNLJ1MD36N`. Во время проверки U-01 на предыдущей версии в Realtime наблюдались по одному событию `generate_lead` и `form_error`, а также `form_start`, `cta_click`, `page_view` и `scroll`. Доступ Viewer к ресурсу GA4 пока не выдан.
 
-В GA4 созданы семь специальных параметров уровня события. События `generate_lead`, `contact_click` и `messenger_click` впервые отмечены ключевыми без значения по умолчанию. Отсчёт ключевых событий начинается с включения этой настройки. В DebugView видны тестовые события. Данные в стандартных отчётах после настройки ключевых событий пока не проверены. [Карта событий](docs/events.md)
+В GA4 созданы семь специальных параметров уровня события. События `generate_lead`, `contact_click` и `messenger_click` впервые отмечены ключевыми без значения по умолчанию. Отсчёт ключевых событий начинается с включения этой настройки. В DebugView видны тестовые события. 17 декабря в отчёте за 19 ноября — 16 декабря видны два тестовых сеанса, 73 события и одно ключевое событие. [Кадр отчёта](docs/screenshots/ga4-traffic.jpg). [Карта событий](docs/events.md)
 
 HTTP GET к публичному корню, восьми страницам и `/404.html` вернул статус 200. Все страницы локально проверены при ширине 375 px. При попытке мобильного прогона на Vercel встроенный браузер сохранил фактическую ширину 1280 px после установки 375 px.
 
 Проект Vercel `lepestok24-practice` связан с указанным выше репозиторием. Ветка production — `main`. Preview для коммита `29b89fc`, запущенный через Vercel API, получил статус `READY`. После push коммита `09c6672` в `main` Vercel автоматически создал production-деплой `dpl_F4pc2ppiJUw7EhFDmh5NEoxfEND3` со статусом `READY`.
+
+## Контрольный прогон 17 декабря
+
+Открыли ссылку U-07 напрямую, собрали 11 роз в крафте за 2 340 ₽ и отправили учебную заявку. Сайт подтвердил номер `REQ-222fba91-6bd7-4122-b3b9-92e2241451e8`. В строке `leads!A5` совпал номер. В реестре записались все пять меток и сумма. GA4 Realtime показал `bouquet_build` и одно `generate_lead` в окне прогона.
+
+После ручного обновления источника Sheets и дашборда DataLens появился `telegram = 1`. В реестре и на дашборде теперь четыре учебные заявки. Статусы на момент проверки — одна `delivered` и три `new`.
+
+- [Подтверждение формы](docs/screenshots/order-confirmation.jpg)
+- [Участок реестра без контактных данных](docs/screenshots/leads-utm.jpg)
+- [GA4 Realtime](docs/screenshots/ga4-realtime.jpg)
+- [DataLens после обновления](docs/screenshots/datalens.jpg)
 
 ## Сценарий посетителя
 

@@ -9,3 +9,6 @@ Thumbs.db
 **/node_modules/
 **/__pycache__/
 *.log
+
+/Защита учебной практики/Личный комплект/
+/defense/winter-practice-analytics/
